@@ -12,6 +12,7 @@ Can machine-learning models forecast the 30-year mortgage rate better than the n
 
 ## Links
 - Final report (PDF): [report/FINAL_REPORT.pdf](report/FINAL_REPORT.pdf)
+- Presentation: https://docs.google.com/videos/d/1x6yUd-QZwCmSZAl4kNZ1SIMXQC7QO1XohDHeP5kREXw/play?usp=sharing
 
 
 ## How to run

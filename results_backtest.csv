@@ -1,0 +1,7 @@
+policy,mean_bps_vs_lock_now,CI95_low,CI95_high,pct_windows_cheaper,pct_windows_costlier
+lock now (benchmark),0.0,0.0,0.0,0.0,0.0
+always wait to deadline,4.67,-1.54,11.07,48.61,49.59
+"oracle (hindsight, unattainable)",-13.84,-17.01,-11.31,77.65,0.0
+model: naive,0.0,0.0,0.0,0.0,0.0
+model: AR (ARIMA-style),-0.28,-2.89,2.02,30.18,43.07
+model: GBM,0.31,-3.61,4.63,31.48,18.6
